@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Правда или действие</title>
+       <link rel="stylesheet" href="chrome.css">
+</head>
+<body>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Iosevka+Charon:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+    </style>
+
+    <div id="main"> 
+        <div id="main-menu">
+            <div class="title typical-font caveat-title">
+                <h1>Правда или действие</h1>
+            </div>
+            
+            <div id="modes">
+                <div id="modes-row">
+                    <label class = "typical-font iosevka-charon-regular" id="mode-label" for="mode-button">Режим игры: </label>
+                    <input type="button" name="mode" id="mode-button" class="button-style iosevka-charon-regular" value="Случайный игрок">
+                </div>
+            </div>
+
+            <div id="start">
+                <input type="button" class="button-style iosevka-charon-regular" name="start" id="start-button" value="Начать игру">
+            </div>
+
+            <div id="players">
+                <div id="form">
+                    <div class="form-row">
+                        <input type="text" class="button-style iosevka-charon-regular" name="player-name" id="player-name" placeholder="Введите имя">
+                        <input type="button" class="button-style iosevka-charon-regular" name="gender" id="gender-button" value="М">
+                        <input type="button" class="button-style iosevka-charon-regular" name="add" id="add-button" value="+">
+                    </div>
+                </div>
+            </div>
+
+            <div id="list">
+                <label id="list-label"
+                class="typical-font iosevka-charon-regular" 
+                for="player-list">Список игроков:</label>
+                    <div id="player-list">
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="truth-or-dare-choice" style="display: none;">
+        <div class = "typical-font iosevka-charon-regular in-game-text" id="dares-table-label">имя игрока</div>
+        <div class="choice-row">
+            <input id="question" type="button" class="button-style iosevka-charon-regular" value="Правда">
+            <p class = "typical-font iosevka-charon-regular in-game-text">или</p>
+            <input id="dare" type="button" class="button-style iosevka-charon-regular" value="Действие">
+        </div>
+    </div>
+
+    <div id="task-dialog">
+        <div id="task-label" class="iosevka-charon-regular typical-font in-game-text">задание</div>
+        <div class="task-rows-container">
+            <div class="task-row">
+                <input id="next" class="button-style iosevka-charon-regular" type="button" value="Следующий вопрос">
+            </div>
+            <div class="task-row">
+                <input id="stop" class="button-style iosevka-charon-regular" type="button" value="Завершить игру">
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>

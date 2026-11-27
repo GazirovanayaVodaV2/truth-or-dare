@@ -1,0 +1,339 @@
+body {
+    --backgroundColor: #90aaf1;
+    --fontColor: #160082;
+
+    --borderColor: #f5cdde;
+    --widgetColor: #ecb7fc;
+    --buttonColor: #dceefc;
+    --buttonColorHover: #e3eef7;
+    --buttonFontColor: #160082;
+
+    --textFieldColor: #f4f8fc;
+
+    --font-size: 20pt;
+    --button-font-size: 18pt;
+
+    background-color: var(--backgroundColor);
+    margin: 0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#truth-or-dare-choice {
+    display: none;
+}
+#task-dialog {
+    display: none;
+}
+
+#main {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.typical-font {
+    color: var(--fontColor);
+    font-size: var(--font-size);
+}
+
+#main-menu {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 1.2em;
+    box-sizing: border-box;
+
+    background-color: var(--widgetColor);
+    border-radius: 20px;
+    box-shadow: 8px 8px 16px rgba(153, 178, 204, 0.4);
+    border: solid; 
+    border-color: var(--borderColor);
+    border-radius: 12px;
+}
+
+#form {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px; 
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#player-name {
+    flex-grow: 1;
+    min-width: 0;
+    background-color: var(--textFieldColor); 
+    border: none;
+    box-shadow: inset 3px 3px 6px rgba(190, 140, 130, 0.6);
+    outline: none;
+    padding: 12px 16px;
+    border-radius: 14px;
+    color: var(--fontColor);
+}
+
+.title {
+    text-align: center;  
+}
+.title h1 {
+    font-size: 2.2rem;
+    margin-top: 0;
+    margin-bottom: 0.5em;
+    text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.6);
+}
+
+#modes {
+    width: 100%; 
+}
+
+#modes-row {
+    display: flex;
+    flex-direction: column; 
+    align-items: stretch;
+    gap: 8px;
+    width: 100%;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+    box-sizing: border-box;
+}
+
+#mode-button {
+    width: 100%;
+    text-align: center;
+}
+
+#start {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5em;
+    margin-bottom: 1.5em;
+}
+
+#start-button {
+    width: 100%;
+}
+
+.button-style {
+    border-radius: 16px;
+    border: none;
+    background-color: var(--buttonColor);
+    color: var(--buttonFontColor) !important;
+    font-size: var(--button-font-size);
+    padding: 12px 16px; 
+    box-sizing: border-box;
+    box-shadow: 4px 4px 8px rgba(180, 170, 120, 0.6);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease, backdrop-filter 0.2s ease;
+}
+
+.button-style:hover {
+    transform: scale(1.04); 
+    background-color: var(--buttonColorHover); 
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+    box-shadow: 6px 6px 12px rgba(180, 170, 120, 0.6);
+}
+
+.button-style:active {
+
+    box-shadow: inset 2px 2px 4px rgba(180, 170, 120, 0.6);
+    transform: scale(1.01);
+}
+
+#list {
+    margin-top: 0.5em;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#player-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 0.5em;
+    gap: 8px; 
+    box-sizing: border-box;
+}
+
+.player-row {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 8px;
+    box-sizing: border-box;
+}
+
+.playerListNameCell {
+    flex-grow: 1;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    text-align: left;
+    color: var(--fontColor);
+    background-color: var(--textFieldColor);
+    border-radius: 14px;
+    padding: 12px 16px;
+    box-sizing: border-box;
+    box-shadow: inset 2px 2px 5px rgba(190, 140, 130, 0.3), 
+                inset -2px -2px 5px rgba(255, 255, 255, 0.6);
+}
+
+.playerListGenderCell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 2.2em;
+    height: 2.2em;
+    padding: 0;
+    border-radius: 50%;
+    background-color: var(--textFieldColor);
+    color: var(--fontColor);
+    font-size: var(--button-font-size);
+    box-shadow: inset 2px 2px 5px rgba(190, 140, 130, 0.3), 
+                inset -2px -2px 5px rgba(255, 255, 255, 0.6);
+    flex-shrink: 0;
+}
+
+.playerListRemoveButtonCell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.playerListRemoveButtonCell input[type="button"] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 2.2em;
+    height: 2.2em;
+    padding: 0;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--buttonColor);
+    color: var(--buttonFontColor) !important;
+    font-size: var(--button-font-size);
+    cursor: pointer;
+    box-shadow: 3px 3px 6px rgba(180, 170, 120, 0.3), 
+                -3px -3px 6px rgba(255, 255, 255, 0.7);
+}
+
+.playerListRemoveButtonCell input[type="button"]:active {
+    box-shadow: inset 2px 2px 4px rgba(180, 170, 120, 0.4), 
+                inset -2px -2px 4px rgba(255, 255, 255, 0.8);
+}
+
+#truth-or-dare-choice {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    margin-top: 15vh;
+    padding: 1.5em;
+    box-sizing: border-box;
+
+    background-color: var(--widgetColor);
+    border-radius: 20px;
+    box-shadow: 8px 8px 16px rgba(153, 178, 204, 0.4), 
+                -8px -8px 16px rgba(255, 255, 255, 0.6);
+    border: none;
+}
+
+#dares-table-label {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.choice-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px; 
+    width: 100%;
+}
+
+#question, #dare {
+    flex: 1;          
+    min-width: fit-content; 
+    text-align: center;
+}
+
+#task-dialog {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    margin-top: 15vh;
+    padding: 1.5em;
+    box-sizing: border-box;
+
+    background-color: var(--widgetColor);
+    border-radius: 20px;
+    box-shadow: 8px 8px 16px rgba(153, 178, 204, 0.4), 
+                -8px -8px 16px rgba(255, 255, 255, 0.6);
+    border: none;
+}
+
+#task-label {
+    text-align: center;
+    margin-bottom: 1em;
+    color: var(--fontColor);
+}
+
+.task-rows-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; 
+    width: 100%;
+}
+
+.task-row {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.task-row input[type="button"] {
+    width: 100%;
+    text-align: center;
+}
+
+.caveat-title {
+    font-family: 'Graskia';
+    src: url('Graskia.otf') format('otf');
+    font-family: "Graskia", cursive;
+    font-optical-sizing: auto;
+    font-weight: bold;
+    font-style: normal;
+}
+
+.iosevka-charon-regular {
+    font-family: 'Graskia', cursive;
+    src: url('Graskia.otf') format('otf');
+    font-weight: 400;
+    font-style: normal;
+}
+
+.in-game-text {
+    background-color: var(--textFieldColor);
+    border-radius: 14px;
+    border: none;
+    box-shadow: inset 2px 2px 5px rgba(190, 140, 130, 0.3), 
+                inset -2px -2px 5px rgba(255, 255, 255, 0.6);
+    padding: 10px 14px;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
